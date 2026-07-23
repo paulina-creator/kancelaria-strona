@@ -3,131 +3,302 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Kancelaria Radcy Prawnego Anna Kowalska</title>
 
 <style>
+
 body {
-    margin: 0;
-    font-family: Georgia, serif;
-    background: #f8f7f3;
-    color: #222;
+    margin:0;
+    font-family: "Georgia", serif;
+    background:#f5efe5;
+    color:#3b2a1d;
 }
 
 header {
-    background: #10233f;
-    color: white;
-    padding: 60px 20px;
-    text-align: center;
+    background:linear-gradient(#eadbc5,#f5efe5);
+    text-align:center;
+    padding:70px 20px;
+    animation:fade 1.5s;
 }
 
-header h1 {
-    font-size: 40px;
+h1 {
+    font-size:45px;
+    color:#5a3924;
 }
 
-section {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 20px;
-}
-
-.box {
-    background: white;
-    padding: 30px;
-    border-radius: 10px;
+.subtitle {
+    font-size:22px;
 }
 
 .photo {
-    width: 180px;
-    height: 180px;
-    background: #ddd;
-    border-radius: 50%;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #555;
+    width:230px;
+    height:230px;
+    background:#d8c4a8;
+    border-radius:50%;
+    margin:30px auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#6b5038;
+    border:5px solid #a67c52;
+    font-style:italic;
 }
+
+.quote {
+    font-size:18px;
+    max-width:500px;
+    margin:auto;
+}
+
+
+nav {
+    background:#5a3924;
+    padding:18px;
+    text-align:center;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:20px;
+}
+
+
+section {
+    max-width:1000px;
+    margin:50px auto;
+    padding:20px;
+    animation:slide 1s;
+}
+
+
+.box {
+    background:#fffaf2;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(90,57,36,0.15);
+}
+
+
+h2 {
+    color:#70472b;
+    border-bottom:2px solid #c19a6b;
+    padding-bottom:10px;
+}
+
+
+.services {
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+
+.card {
+    flex:1;
+    min-width:220px;
+    background:#eadbc5;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+
+.card:hover {
+    transform:translateY(-8px);
+}
+
+
+.contact {
+    font-size:18px;
+}
+
 
 footer {
-    background: #10233f;
-    color: white;
-    text-align: center;
-    padding: 20px;
+    background:#5a3924;
+    color:white;
+    text-align:center;
+    padding:25px;
 }
 
-a {
-    color: #10233f;
+
+button {
+    background:#a67c52;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    font-size:16px;
 }
+
+
+button:hover {
+    background:#70472b;
+}
+
+
+@keyframes fade {
+from {opacity:0;}
+to {opacity:1;}
+}
+
+
+@keyframes slide {
+from {transform:translateY(30px); opacity:0;}
+to {transform:translateY(0); opacity:1;}
+}
+
+
 </style>
 
 </head>
 
+
 <body>
 
+
 <header>
+
 <h1>Kancelaria Radcy Prawnego Anna Kowalska</h1>
-<p>Profesjonalna pomoc prawna w zakresie prawa cywilnego</p>
+
+<p class="subtitle">
+Profesjonalna pomoc prawna z indywidualnym podejściem do każdej sprawy
+</p>
+
+
+<div class="photo">
+Miejsce na zdjęcie
+</div>
+
+
+<p class="quote">
+„Przecież nie płacicie mi za to, jak wyglądam” 
+</p>
+
+
+<br>
+
+<button>
+Umów poradę prawną
+</button>
+
+
 </header>
 
 
-<section>
-<div class="box">
 
-<div class="photo">
-Zdjęcie
-</div>
+<nav>
+
+<a href="#o-mnie">O kancelarii</a>
+<a href="#uslugi">Usługi</a>
+<a href="#kontakt">Kontakt</a>
+
+</nav>
+
+
+
+<section id="o-mnie">
+
+<div class="box">
 
 <h2>O kancelarii</h2>
 
 <p>
-Radca prawny Anna Kowalska świadczy profesjonalną pomoc prawną
-w zakresie prawa cywilnego. Kancelaria zapewnia indywidualne
-podejście do każdej sprawy oraz rzetelną analizę sytuacji prawnej klienta.
+Tutaj zostanie dodany opis kancelarii oraz doświadczenia
+radcy prawnego Anny Kowalskiej.
 </p>
 
 </div>
+
 </section>
 
 
-<section>
+
+<section id="uslugi">
+
 <div class="box">
 
 <h2>Zakres usług</h2>
 
-<ul>
-<li>Prawo cywilne</li>
-<li>Analiza i przygotowywanie umów</li>
-<li>Dochodzić roszczeń i ochrona interesów klientów</li>
-</ul>
+
+<div class="services">
+
+
+<div class="card">
+<h3>Prawo cywilne</h3>
+<p>
+Pomoc prawna w sprawach cywilnych, umowach oraz sporach.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Umowy</h3>
+<p>
+Analiza, przygotowywanie oraz negocjowanie umów.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Konsultacje prawne</h3>
+<p>
+Indywidualna analiza sytuacji prawnej klienta.
+</p>
+</div>
+
 
 </div>
+
+</div>
+
 </section>
 
 
-<section>
+
+
+<section id="kontakt">
+
 <div class="box">
 
 <h2>Kontakt</h2>
 
-<p>
-📍 Warszawa, ul. Kolorowa 17
-</p>
+
+<div class="contact">
+
+<p>📍 ul. Kolorowa 17, Warszawa</p>
+
+<p>☎ Telefon: 123 456 789</p>
+
+<p>✉ E-mail: anna.kowalska@radca.pl</p>
+
 
 <p>
-☎ Telefon: 496 583 405
+W sprawie umówienia się na poradę prawną
+proszę kontaktować się telefonicznie:
+<br>
+<strong>123 456 789</strong>
 </p>
 
-<p>
-✉ E-mail: kontakt@kancelaria.pl
-</p>
 
 </div>
+
+</div>
+
 </section>
 
 
+
+
 <footer>
+
 © 2026 Kancelaria Radcy Prawnego Anna Kowalska
+<br>
+Polityka prywatności | Cookies
+
 </footer>
+
 
 </body>
 </html>
