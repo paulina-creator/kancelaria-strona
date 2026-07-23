@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -8,145 +9,271 @@
 
 <style>
 
-body {
-    margin:0;
-    font-family: "Georgia", serif;
-    background:#f5efe5;
-    color:#3b2a1d;
+* {
+    box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #f8efe2, #e6d0ae);
+    color: #3b2a1d;
+}
+
+
+/* GÓRNA CZĘŚĆ */
 
 header {
-    background:linear-gradient(#eadbc5,#f5efe5);
-    text-align:center;
-    padding:70px 20px;
-    animation:fade 1.5s;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+    radial-gradient(circle at top, #fffaf2, #e8d2b1);
+    animation: pojawienie 1.5s;
 }
+
 
 h1 {
-    font-size:45px;
-    color:#5a3924;
+    font-size: 45px;
+    color: #5a3924;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
+
 
 .subtitle {
-    font-size:22px;
+    font-size: 22px;
+    color: #705239;
 }
+
+
+
+/* MIEJSCE NA ZDJĘCIE */
 
 .photo {
-    width:230px;
-    height:230px;
-    background:#d8c4a8;
-    border-radius:50%;
-    margin:30px auto;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#6b5038;
-    border:5px solid #a67c52;
-    font-style:italic;
+    width: 260px;
+    height: 260px;
+    margin: 40px auto;
+
+    border-radius: 50%;
+
+    background: #f5ead9;
+
+    border: 8px solid #b08b57;
+
+    box-shadow:
+    0 20px 45px rgba(90,57,36,0.3),
+    inset 0 0 20px rgba(255,255,255,0.8);
 }
+
+
+/* PODPIS */
 
 .quote {
-    font-size:18px;
-    max-width:500px;
-    margin:auto;
+
+    font-size: 18px;
+    color: #6b5038;
+    font-style: italic;
+
+    max-width: 500px;
+    margin: 20px auto;
 }
 
 
-nav {
-    background:#5a3924;
-    padding:18px;
-    text-align:center;
-}
 
-nav a {
+/* PRZYCISK */
+
+button {
+
+    background: linear-gradient(135deg,#b08b57,#7d5735);
+
     color:white;
-    text-decoration:none;
-    margin:20px;
-}
 
+    border:none;
 
-section {
-    max-width:1000px;
-    margin:50px auto;
-    padding:20px;
-    animation:slide 1s;
-}
+    padding:16px 35px;
 
+    border-radius:40px;
 
-.box {
-    background:#fffaf2;
-    padding:40px;
-    border-radius:20px;
-    box-shadow:0 10px 30px rgba(90,57,36,0.15);
-}
+    font-size:17px;
 
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.25);
 
-h2 {
-    color:#70472b;
-    border-bottom:2px solid #c19a6b;
-    padding-bottom:10px;
-}
+    cursor:pointer;
 
-
-.services {
-    display:flex;
-    gap:20px;
-    flex-wrap:wrap;
-}
-
-
-.card {
-    flex:1;
-    min-width:220px;
-    background:#eadbc5;
-    padding:25px;
-    border-radius:15px;
     transition:0.3s;
 }
 
 
-.card:hover {
-    transform:translateY(-8px);
+button:hover {
+
+    transform:translateY(-5px);
+
 }
 
+
+
+/* MENU */
+
+nav {
+
+    background:#5a3924;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.25);
+
+}
+
+
+nav a {
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:20px;
+
+}
+
+
+
+/* SEKCJE */
+
+section {
+
+    max-width:1050px;
+
+    margin:60px auto;
+
+    padding:20px;
+
+}
+
+
+
+.box {
+
+    background:rgba(255,250,242,0.9);
+
+    padding:45px;
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+    0 25px 50px rgba(90,57,36,0.18);
+
+}
+
+
+
+h2 {
+
+    color:#70472b;
+
+    font-size:30px;
+
+}
+
+
+
+/* USŁUGI */
+
+.services {
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.card {
+
+    flex:1;
+
+    min-width:220px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+
+    background:
+    linear-gradient(145deg,#f2dfc3,#ddbd90);
+
+
+    box-shadow:
+
+    10px 10px 25px rgba(90,57,36,0.2),
+
+    -5px -5px 15px rgba(255,255,255,0.5);
+
+
+    transition:0.4s;
+
+}
+
+
+.card:hover {
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+}
+
+
+
+/* KONTAKT */
 
 .contact {
-    font-size:18px;
+
+    font-size:19px;
+
 }
 
+
+
+/* STOPKA */
 
 footer {
+
     background:#5a3924;
+
     color:white;
+
     text-align:center;
-    padding:25px;
+
+    padding:30px;
+
 }
 
 
-button {
-    background:#a67c52;
-    color:white;
-    border:none;
-    padding:15px 30px;
-    border-radius:30px;
-    font-size:16px;
+
+/* ANIMACJA */
+
+@keyframes pojawienie {
+
+from {
+
+opacity:0;
+transform:translateY(-30px);
+
 }
 
+to {
 
-button:hover {
-    background:#70472b;
+opacity:1;
+transform:translateY(0);
+
 }
 
-
-@keyframes fade {
-from {opacity:0;}
-to {opacity:1;}
-}
-
-
-@keyframes slide {
-from {transform:translateY(30px); opacity:0;}
-to {transform:translateY(0); opacity:1;}
 }
 
 
@@ -160,58 +287,73 @@ to {transform:translateY(0); opacity:1;}
 
 <header>
 
-<h1>Kancelaria Radcy Prawnego Anna Kowalska</h1>
+
+<h1>
+Kancelaria Radcy Prawnego Anna Kowalska
+</h1>
+
 
 <p class="subtitle">
-Profesjonalna pomoc prawna z indywidualnym podejściem do każdej sprawy
+Profesjonalna pomoc prawna z indywidualnym podejściem
 </p>
 
 
-<div class="photo">
-Miejsce na zdjęcie
-</div>
+
+<div class="photo"></div>
+
 
 
 <p class="quote">
-„Przecież nie płacicie mi za to, jak wyglądam” 
+Przecież nie płacicie mi za to, jak wyglądam 😉
 </p>
 
 
-<br>
 
 <button>
 Umów poradę prawną
 </button>
 
 
+
 </header>
+
 
 
 
 <nav>
 
-<a href="#o-mnie">O kancelarii</a>
+<a href="#o">O kancelarii</a>
+
 <a href="#uslugi">Usługi</a>
+
 <a href="#kontakt">Kontakt</a>
 
 </nav>
 
 
 
-<section id="o-mnie">
+
+
+<section id="o">
 
 <div class="box">
 
-<h2>O kancelarii</h2>
+<h2>
+O kancelarii
+</h2>
+
 
 <p>
-Tutaj zostanie dodany opis kancelarii oraz doświadczenia
-radcy prawnego Anny Kowalskiej.
+Tutaj zostanie dodany opis kancelarii.
 </p>
+
 
 </div>
 
 </section>
+
+
+
 
 
 
@@ -219,41 +361,64 @@ radcy prawnego Anny Kowalskiej.
 
 <div class="box">
 
-<h2>Zakres usług</h2>
+<h2>
+Zakres usług
+</h2>
 
 
 <div class="services">
 
 
 <div class="card">
-<h3>Prawo cywilne</h3>
+
+<h3>
+Prawo cywilne
+</h3>
+
 <p>
-Pomoc prawna w sprawach cywilnych, umowach oraz sporach.
+Pomoc prawna w sprawach cywilnych, sporach i umowach.
 </p>
+
 </div>
+
 
 
 <div class="card">
-<h3>Umowy</h3>
+
+<h3>
+Umowy
+</h3>
+
 <p>
-Analiza, przygotowywanie oraz negocjowanie umów.
+Przygotowywanie i analiza dokumentów prawnych.
 </p>
+
 </div>
+
+
 
 
 <div class="card">
-<h3>Konsultacje prawne</h3>
+
+<h3>
+Konsultacje prawne
+</h3>
+
 <p>
-Indywidualna analiza sytuacji prawnej klienta.
+Indywidualna analiza sytuacji klienta.
 </p>
+
 </div>
 
 
 </div>
+
 
 </div>
 
 </section>
+
+
 
 
 
@@ -262,31 +427,30 @@ Indywidualna analiza sytuacji prawnej klienta.
 
 <div class="box">
 
-<h2>Kontakt</h2>
+
+<h2>
+Kontakt
+</h2>
 
 
 <div class="contact">
 
+
 <p>📍 ul. Kolorowa 17, Warszawa</p>
 
-<p>☎ Telefon: 123 456 789</p>
+<p>☎ 123 456 789</p>
 
-<p>✉ E-mail: anna.kowalska@radca.pl</p>
-
-
-<p>
-W sprawie umówienia się na poradę prawną
-proszę kontaktować się telefonicznie:
-<br>
-<strong>123 456 789</strong>
-</p>
+<p>✉ anna.kowalska@radca.pl</p>
 
 
 </div>
 
+
 </div>
+
 
 </section>
+
 
 
 
@@ -294,11 +458,15 @@ proszę kontaktować się telefonicznie:
 <footer>
 
 © 2026 Kancelaria Radcy Prawnego Anna Kowalska
+
 <br>
+
 Polityka prywatności | Cookies
 
 </footer>
 
 
+
 </body>
+
 </html>
