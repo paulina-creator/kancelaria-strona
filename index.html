@@ -9,9 +9,6 @@
 <title>Kancelaria Radcy Prawnego Anna Kowalska</title>
 
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 
@@ -32,19 +29,20 @@ body{
 
 margin:0;
 
+font-family:'Poppins',sans-serif;
+
 background:
 
 linear-gradient(
 180deg,
-#f7f9fc,
+#f5f8ff,
 #ffffff
 );
-
-font-family:'Poppins',sans-serif;
 
 color:#222;
 
 }
+
 
 
 .container{
@@ -56,38 +54,35 @@ margin:auto;
 }
 
 
-h1,h2,h3{
 
-font-family:'Playfair Display',serif;
+/* NAGŁÓWEK */
 
-}
-
-
-
-/* GÓRNY PANEL */
 
 header{
 
-margin-top:30px;
+margin-top:35px;
 
 padding:45px;
 
-border-radius:35px;
+border-radius:40px;
 
 
 background:
 
 linear-gradient(
 135deg,
-#0b2342,
-#1d4b80,
-#0b2342
+#071d38,
+#173f70,
+#071d38
 );
 
 
 box-shadow:
 
-0 30px 70px rgba(0,0,0,0.25);
+0 40px 90px rgba(0,0,0,.3);
+
+
+animation: wejscie 1.2s;
 
 }
 
@@ -107,13 +102,13 @@ gap:35px;
 
 .symbol{
 
-font-size:130px;
+font-size:140px;
 
-color:#d8b56a;
+color:#d7b36a;
 
 text-shadow:
 
-0 0 25px rgba(216,181,106,0.7);
+0 0 30px rgba(215,179,106,.8);
 
 }
 
@@ -121,11 +116,13 @@ text-shadow:
 
 .title{
 
-margin:0;
+font-family:'Playfair Display',serif;
 
 font-size:48px;
 
 color:white;
+
+margin:0;
 
 white-space:nowrap;
 
@@ -133,7 +130,6 @@ white-space:nowrap;
 
 
 
-/* MENU */
 
 nav{
 
@@ -141,22 +137,22 @@ margin-top:35px;
 
 padding:18px;
 
-border-radius:20px;
+border-radius:25px;
 
 
 background:
 
 linear-gradient(
 90deg,
-#d8b56a,
-#f2dfad,
-#d8b56a
+#d7b36a,
+#f4dfab,
+#d7b36a
 );
 
 
 box-shadow:
 
-0 15px 35px rgba(0,0,0,0.2);
+0 15px 30px rgba(0,0,0,.25);
 
 }
 
@@ -166,13 +162,13 @@ nav a{
 
 text-decoration:none;
 
-color:#0b2342;
+color:#071d38;
 
 font-weight:600;
 
 margin-right:35px;
 
-transition:0.3s;
+transition:.3s;
 
 }
 
@@ -182,19 +178,20 @@ nav a:hover{
 
 color:white;
 
-letter-spacing:1px;
+letter-spacing:2px;
 
 }
 
-/* HERO */
+
+
+/* BANER */
 
 
 .hero{
 
-margin-top:50px;
+margin-top:55px;
 
 padding:80px;
-
 
 display:flex;
 
@@ -215,12 +212,13 @@ linear-gradient(
 );
 
 
-border-radius:40px;
+
+border-radius:45px;
 
 
 box-shadow:
 
-0 35px 80px rgba(0,0,0,0.15);
+0 40px 90px rgba(0,0,0,.18);
 
 
 overflow:hidden;
@@ -231,33 +229,30 @@ position:relative;
 
 
 
-
-.hero::before{
+.hero:before{
 
 content:"";
 
 position:absolute;
 
-width:500px;
+width:600px;
 
-height:500px;
+height:600px;
+
+right:-200px;
+
+top:-200px;
 
 
 background:
 
 radial-gradient(
 circle,
-rgba(216,181,106,0.35),
-transparent 70%
+rgba(215,179,106,.35),
+transparent
 );
 
-
-right:-150px;
-
-top:-200px;
-
 }
-
 
 
 
@@ -273,11 +268,13 @@ z-index:2;
 
 .hero h2{
 
-font-size:48px;
+font-family:'Playfair Display',serif;
 
-line-height:1.35;
+font-size:50px;
 
-color:#0b2342;
+color:#071d38;
+
+line-height:1.3;
 
 }
 
@@ -285,27 +282,19 @@ color:#0b2342;
 
 .hero p{
 
-font-size:22px;
+font-size:23px;
 
 line-height:1.8;
-
-color:#444;
-
-max-width:600px;
 
 }
 
 
 
-/* PRZYCISK */
-
-
 button{
 
-margin-top:30px;
+margin-top:25px;
 
-padding:18px 40px;
-
+padding:18px 45px;
 
 border:none;
 
@@ -316,8 +305,8 @@ background:
 
 linear-gradient(
 135deg,
-#d8b56a,
-#a98235
+#d7b36a,
+#a57b32
 );
 
 
@@ -325,21 +314,17 @@ color:white;
 
 font-size:18px;
 
-font-weight:600;
-
-
-cursor:pointer;
+font-weight:bold;
 
 
 box-shadow:
 
-0 15px 35px rgba(0,0,0,0.25);
+0 20px 40px rgba(0,0,0,.25);
 
 
-transition:0.4s;
+transition:.4s;
 
 }
-
 
 
 button:hover{
@@ -353,16 +338,11 @@ scale(1.05);
 
 
 
-/* RAMKA NA ZDJĘCIE */
+.photo{
 
+width:340px;
 
-.photo-frame{
-
-
-width:330px;
-
-height:330px;
-
+height:340px;
 
 border-radius:50%;
 
@@ -371,27 +351,24 @@ background:
 
 linear-gradient(
 135deg,
-#ffffff,
-#f7f2e9
+white,
+#f5efe3
 );
-
 
 
 border:
 
-10px solid #d8b56a;
+12px solid #d7b36a;
 
 
 
 box-shadow:
 
-0 30px 70px rgba(0,0,0,0.25),
-
-inset 0 0 30px white;
+0 40px 80px rgba(0,0,0,.25);
 
 
 
-transition:0.5s;
+transition:.5s;
 
 
 position:relative;
@@ -402,14 +379,359 @@ z-index:2;
 
 
 
-.photo-frame:hover{
+.photo:hover{
 
 transform:
 
-scale(1.05)
-rotate(3deg);
+rotate(5deg)
+scale(1.05);
 
 }
+
+
+
+
+
+/* SEKCJE */
+
+
+.section{
+
+margin-top:60px;
+
+padding:60px;
+
+
+background:
+
+rgba(255,255,255,.9);
+
+
+border-radius:40px;
+
+
+box-shadow:
+
+0 30px 70px rgba(0,0,0,.12);
+
+
+animation: wejscie 1s;
+
+}
+
+
+
+.section h2{
+
+font-family:'Playfair Display',serif;
+
+font-size:42px;
+
+color:#071d38;
+
+text-align:center;
+
+}
+
+
+
+/* KONTAKT */
+
+
+.contact-text{
+
+text-align:center;
+
+font-size:23px;
+
+line-height:1.8;
+
+}
+
+
+
+.phone{
+
+margin-top:30px;
+
+font-size:45px;
+
+font-weight:bold;
+
+color:#173f70;
+
+
+background:
+
+linear-gradient(
+135deg,
+#f8f2e7,
+#ffffff
+);
+
+
+padding:25px;
+
+border-radius:30px;
+
+
+box-shadow:
+
+0 20px 40px rgba(0,0,0,.15);
+
+}
+
+
+
+
+/* USŁUGI */
+
+
+.cards{
+
+display:flex;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+flex:1;
+
+min-width:220px;
+
+padding:35px;
+
+
+border-radius:30px;
+
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#edf4ff
+);
+
+
+
+box-shadow:
+
+0 20px 40px rgba(0,0,0,.12);
+
+
+
+transition:.4s;
+
+
+border:
+
+1px solid rgba(215,179,106,.5);
+
+}
+
+
+
+.card:hover{
+
+transform:
+
+translateY(-15px)
+scale(1.03);
+
+
+box-shadow:
+
+0 35px 60px rgba(0,0,0,.2);
+
+}
+
+
+
+.card h3{
+
+color:#173f70;
+
+font-size:25px;
+
+}
+
+
+
+.card p{
+
+line-height:1.7;
+
+}
+
+
+
+/* OPIS */
+
+
+.description{
+
+font-size:21px;
+
+line-height:2;
+
+text-align:justify;
+
+}
+
+
+
+/* LICZNIKI */
+
+
+.stats{
+
+display:flex;
+
+justify-content:center;
+
+gap:50px;
+
+margin-top:40px;
+
+}
+
+
+
+.stat{
+
+text-align:center;
+
+}
+
+
+
+.stat strong{
+
+display:block;
+
+font-size:45px;
+
+color:#d7b36a;
+
+}
+
+
+
+.stat span{
+
+font-size:18px;
+
+}
+
+
+
+/* OPINIE */
+
+
+.review{
+
+padding:30px;
+
+margin:20px;
+
+border-radius:25px;
+
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#f5f8ff
+);
+
+
+box-shadow:
+
+0 15px 30px rgba(0,0,0,.1);
+
+
+font-size:19px;
+
+}
+
+
+
+.stars{
+
+color:#d7b36a;
+
+font-size:25px;
+
+}
+
+
+
+/* STOPKA */
+
+
+footer{
+
+margin-top:70px;
+
+padding:45px;
+
+
+border-radius:40px 40px 0 0;
+
+
+background:
+
+linear-gradient(
+135deg,
+#071d38,
+#173f70
+);
+
+
+color:white;
+
+
+text-align:center;
+
+line-height:2;
+
+}
+
+
+
+/* ANIMACJA */
+
+
+@keyframes wejscie{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
 
 </style>
 
@@ -427,19 +749,13 @@ rotate(3deg);
 
 <div class="logo">
 
-
 <div class="symbol">
-
 §
-
 </div>
 
 
-
 <h1 class="title">
-
 Kancelaria Radcy Prawnego Anna Kowalska
-
 </h1>
 
 
@@ -461,6 +777,8 @@ Kancelaria Radcy Prawnego Anna Kowalska
 
 
 </header>
+
+
 
 <section class="hero">
 
@@ -487,10 +805,377 @@ Umów konsultację
 
 
 
-<div class="photo-frame">
+<div class="photo">
+
+</div>
+
+
+</section>
+
+
+
+
+<section class="section" id="kontakt">
+
+
+<h2>
+Kontakt
+</h2>
+
+
+
+<div class="contact-text">
+
+
+W sprawie umówienia się na konsultację prawną
+proszę o kontakt telefoniczny:
+
+
+<div class="phone">
+
+123 456 789
+
+</div>
+
+
+<p>
+
+E-mail:
+<br>
+
+anna.kowalska@radca.pl
+
+</p>
+
+
+<p>
+
+Adres:
+<br>
+
+ul. Kolorowa 17
+<br>
+Warszawa
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="section" id="uslugi">
+
+
+<h2>
+Zakres usług
+</h2>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>
+Prawo cywilne
+</h3>
+
+<p>
+
+Pomoc prawna w sprawach cywilnych,
+sporach, zobowiązaniach oraz ochronie
+praw i interesów klientów.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Umowy
+</h3>
+
+<p>
+
+Przygotowywanie, analiza oraz opiniowanie
+umów i dokumentów prawnych.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Konsultacje prawne
+</h3>
+
+<p>
+
+Profesjonalna analiza sytuacji prawnej
+oraz wskazanie możliwych rozwiązań.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Reprezentacja klientów
+</h3>
+
+<p>
+
+Reprezentowanie klientów przed sądami
+i innymi instytucjami.
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="section" id="opis">
+
+
+<h2>
+O kancelarii
+</h2>
+
+
+
+<div class="stats">
+
+
+<div class="stat">
+
+<strong>
+15+
+</strong>
+
+<span>
+lat doświadczenia
+</span>
+
+</div>
+
+
+
+<div class="stat">
+
+<strong>
+300+
+</strong>
+
+<span>
+prowadzonych spraw
+</span>
+
+</div>
+
+
+
+<div class="stat">
+
+<strong>
+100%
+</strong>
+
+<span>
+zaangażowania
+</span>
+
+</div>
+
+
+</div>
+
+
+
+<p class="description">
+
+
+Jako radca prawny od wielu lat świadczę
+profesjonalną pomoc prawną, opartą na
+doświadczeniu oraz indywidualnym podejściu
+do każdej sprawy.
+
+
+<br><br>
+
+
+Wieloletnia praktyka pozwala mi skutecznie
+analizować problemy prawne oraz dobierać
+rozwiązania najlepiej odpowiadające potrzebom
+moich klientów.
+
+
+<br><br>
+
+
+Do każdej sprawy podchodzę z pełnym
+zaangażowaniem, dbając o ochronę praw
+i interesów osób, które obdarzyły mnie
+swoim zaufaniem.
+
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="section" id="opinie">
+
+
+<h2>
+Opinie klientów
+</h2>
+
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+
+Profesjonalne podejście, szybki kontakt
+i skuteczna pomoc prawna.
+
+
+</div>
+
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+
+Pełne zaangażowanie oraz indywidualne
+podejście do sprawy.
+
 
 </div>
 
 
 
 </section>
+
+
+
+
+
+
+
+<section class="section">
+
+
+<h2>
+Znajdź kancelarię
+</h2>
+
+
+
+<p style="text-align:center;font-size:22px">
+
+Tutaj później dodamy mapę Google.
+
+<br>
+
+ul. Kolorowa 17, Warszawa
+
+</p>
+
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+
+Kancelaria Radcy Prawnego
+<br>
+
+Anna Kowalska
+
+
+<br><br>
+
+
+Telefon:
+123 456 789
+
+
+<br>
+
+
+anna.kowalska@radca.pl
+
+
+<br><br>
+
+
+Polityka prywatności
+|
+Pliki cookies
+
+
+<br><br>
+
+
+© 2026 Wszystkie prawa zastrzeżone
+
+
+</footer>
+
+
+
+
+</div>
+
+
+</body>
+
+</html>
