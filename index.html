@@ -1,278 +1,242 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kancelaria Radcy Prawnego Anna Kowalska</title>
+<title>Kancelaria Radcy Prawnego Agnieszka Dycha</title>
 
 <style>
 
-* {
-    box-sizing: border-box;
+body{
+    margin:0;
+    font-family:Georgia, serif;
+    background:#f7f7f7;
+    color:#1f1f1f;
 }
 
-body {
-    margin: 0;
-    font-family: Georgia, serif;
-    background: linear-gradient(135deg, #f8efe2, #e6d0ae);
-    color: #3b2a1d;
-}
-
-
-/* GÓRNA CZĘŚĆ */
-
-header {
-    text-align: center;
-    padding: 80px 20px;
-    background:
-    radial-gradient(circle at top, #fffaf2, #e8d2b1);
-    animation: pojawienie 1.5s;
+.container{
+    margin-left:8%;
+    margin-right:8%;
 }
 
 
-h1 {
-    font-size: 45px;
-    color: #5a3924;
-    text-shadow: 0 4px 10px rgba(0,0,0,0.15);
-}
+/* GÓRA STRONY */
 
-
-.subtitle {
-    font-size: 22px;
-    color: #705239;
-}
-
-
-
-/* MIEJSCE NA ZDJĘCIE */
-
-.photo {
-    width: 260px;
-    height: 260px;
-    margin: 40px auto;
-
-    border-radius: 50%;
-
-    background: #f5ead9;
-
-    border: 8px solid #b08b57;
-
-    box-shadow:
-    0 20px 45px rgba(90,57,36,0.3),
-    inset 0 0 20px rgba(255,255,255,0.8);
-}
-
-
-/* PODPIS */
-
-.quote {
-
-    font-size: 18px;
-    color: #6b5038;
-    font-style: italic;
-
-    max-width: 500px;
-    margin: 20px auto;
-}
-
-
-
-/* PRZYCISK */
-
-button {
-
-    background: linear-gradient(135deg,#b08b57,#7d5735);
-
+.top{
+    background:#163a66;
     color:white;
-
-    border:none;
-
-    padding:16px 35px;
-
-    border-radius:40px;
-
-    font-size:17px;
-
-    box-shadow:
-    0 12px 25px rgba(0,0,0,0.25);
-
-    cursor:pointer;
-
-    transition:0.3s;
+    padding:30px;
 }
 
-
-button:hover {
-
-    transform:translateY(-5px);
-
+.logo{
+    display:flex;
+    align-items:center;
+    gap:30px;
 }
 
+.paragraf{
+    font-size:120px;
+    line-height:1;
+}
+
+.nazwa h1{
+    margin:0;
+    font-size:40px;
+}
 
 
 /* MENU */
 
-nav {
-
-    background:#5a3924;
-
-    padding:20px;
-
-    text-align:center;
-
-    box-shadow:0 5px 20px rgba(0,0,0,0.25);
-
+.menu{
+    background:#c5a25b;
+    padding:15px;
+    margin-top:20px;
 }
 
-
-nav a {
-
+.menu a{
     color:white;
-
     text-decoration:none;
+    margin-right:30px;
+    font-size:18px;
+    font-weight:bold;
+}
 
-    margin:20px;
+
+/* BANER */
+
+.banner{
+
+    background:
+    linear-gradient(
+    135deg,
+    white,
+    #dce7f7);
+
+    padding:80px 50px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
 
 }
 
+
+.quote{
+
+    font-size:34px;
+
+    max-width:500px;
+
+    color:#163a66;
+
+    font-style:italic;
+
+}
+
+
+.photo{
+
+    width:280px;
+
+    height:280px;
+
+    border-radius:50%;
+
+    background:white;
+
+    border:8px solid #c5a25b;
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,0.2);
+
+}
+
+
+/* ZŁOTY PASEK */
+
+.separator{
+
+    height:8px;
+
+    background:#c5a25b;
+
+}
 
 
 /* SEKCJE */
 
-section {
+.section{
 
-    max-width:1050px;
+    background:white;
 
-    margin:60px auto;
+    padding:50px;
 
-    padding:20px;
-
-}
-
-
-
-.box {
-
-    background:rgba(255,250,242,0.9);
-
-    padding:45px;
-
-    border-radius:25px;
-
+    margin-bottom:40px;
 
     box-shadow:
+    0 10px 30px rgba(0,0,0,0.08);
 
-    0 25px 50px rgba(90,57,36,0.18);
+}
+
+
+h2{
+
+    color:#163a66;
+
+    font-size:32px;
 
 }
 
 
+.contact{
 
-h2 {
+    text-align:center;
 
-    color:#70472b;
+    font-size:28px;
 
-    font-size:30px;
+    line-height:1.8;
 
 }
 
+
+.phone{
+
+    font-size:42px;
+
+    color:#163a66;
+
+    font-weight:bold;
+
+}
 
 
 /* USŁUGI */
 
-.services {
+.services{
 
     display:flex;
 
-    gap:25px;
+    gap:20px;
 
     flex-wrap:wrap;
 
 }
 
 
-.card {
+.service{
 
     flex:1;
 
     min-width:220px;
 
+    background:#eef3fa;
+
     padding:30px;
 
     border-radius:20px;
 
-
-    background:
-    linear-gradient(145deg,#f2dfc3,#ddbd90);
-
-
     box-shadow:
-
-    10px 10px 25px rgba(90,57,36,0.2),
-
-    -5px -5px 15px rgba(255,255,255,0.5);
-
-
-    transition:0.4s;
+    0 8px 20px rgba(0,0,0,0.1);
 
 }
 
 
-.card:hover {
+.service:hover{
 
-    transform:
-    translateY(-10px)
-    scale(1.03);
+    transform:translateY(-5px);
 
-}
-
-
-
-/* KONTAKT */
-
-.contact {
-
-    font-size:19px;
+    transition:0.3s;
 
 }
 
+
+/* OPIS */
+
+.opis{
+
+    font-size:22px;
+
+    line-height:1.9;
+
+}
 
 
 /* STOPKA */
 
-footer {
+footer{
 
-    background:#5a3924;
+    background:#163a66;
 
     color:white;
 
-    text-align:center;
-
     padding:30px;
 
-}
-
-
-
-/* ANIMACJA */
-
-@keyframes pojawienie {
-
-from {
-
-opacity:0;
-transform:translateY(-30px);
-
-}
-
-to {
-
-opacity:1;
-transform:translateY(0);
-
-}
+    text-align:center;
 
 }
 
@@ -281,167 +245,110 @@ transform:translateY(0);
 
 </head>
 
-
 <body>
 
 
-<header>
+<div class="container">
 
+<div class="top">
+
+<div class="logo">
+
+<div class="paragraf">
+§
+</div>
+
+
+<div class="nazwa">
 
 <h1>
-Kancelaria Radcy Prawnego Anna Kowalska
+Kancelaria Radcy Prawnego
+<br>
+Agnieszka Dycha
 </h1>
 
 
-<p class="subtitle">
-Profesjonalna pomoc prawna z indywidualnym podejściem
-</p>
-
-
-
-<div class="photo"></div>
-
-
-
-<p class="quote">
-Przecież nie płacicie mi za to, jak wyglądam 😉
-</p>
-
-
-
-<button>
-Umów poradę prawną
-</button>
-
-
-
-</header>
-
-
-
-
-<nav>
-
-<a href="#o">O kancelarii</a>
-
-<a href="#uslugi">Usługi</a>
+<div class="menu">
 
 <a href="#kontakt">Kontakt</a>
-
-</nav>
-
-
-
-
-
-<section id="o">
-
-<div class="box">
-
-<h2>
-O kancelarii
-</h2>
-
-
-<p>
-Tutaj zostanie dodany opis kancelarii.
-</p>
-
-
-</div>
-
-</section>
-
-
-
-
-
-
-<section id="uslugi">
-
-<div class="box">
-
-<h2>
-Zakres usług
-</h2>
-
-
-<div class="services">
-
-
-<div class="card">
-
-<h3>
-Prawo cywilne
-</h3>
-
-<p>
-Pomoc prawna w sprawach cywilnych, sporach i umowach.
-</p>
-
-</div>
-
-
-
-<div class="card">
-
-<h3>
-Umowy
-</h3>
-
-<p>
-Przygotowywanie i analiza dokumentów prawnych.
-</p>
-
-</div>
-
-
-
-
-<div class="card">
-
-<h3>
-Konsultacje prawne
-</h3>
-
-<p>
-Indywidualna analiza sytuacji klienta.
-</p>
+<a href="#uslugi">Zakres usług</a>
+<a href="#opis">Opis</a>
 
 </div>
 
 
 </div>
 
+</div>
 
 </div>
 
-</section>
+
+
+<div class="banner">
+
+<div class="quote">
+
+Przecież nie płacicie mi za to jak wyglądam.
+
+</div>
+
+
+<div class="photo">
+
+</div>
+
+</div>
+
+
+<div class="separator"></div>
 
 
 
+<div class="section" id="kontakt">
 
-
-
-<section id="kontakt">
-
-<div class="box">
-
-
-<h2>
-Kontakt
-</h2>
+<h2>Kontakt</h2>
 
 
 <div class="contact">
 
+Kontakt telefoniczny w sprawie umówienia się na konsultację prawną:
 
-<p>📍 ul. Kolorowa 17, Warszawa</p>
+<br><br>
 
-<p>☎ 123 456 789</p>
+<div class="phone">
+123 456 789
+</div>
 
-<p>✉ anna.kowalska@radca.pl</p>
+</div>
 
+</div>
+
+
+
+
+<div class="section" id="uslugi">
+
+<h2>Zakres usług</h2>
+
+
+<div class="services">
+
+<div class="service">
+Prawo cywilne
+</div>
+
+<div class="service">
+Konsultacje prawne
+</div>
+
+<div class="service">
+Przygotowywanie umów
+</div>
+
+<div class="service">
+Reprezentacja klientów
+</div>
 
 </div>
 
@@ -449,23 +356,41 @@ Kontakt
 </div>
 
 
-</section>
 
+
+<div class="section" id="opis">
+
+<h2>O kancelarii</h2>
+
+
+<p class="opis">
+
+Jako radca prawny od wielu lat świadczę profesjonalną pomoc prawną, opartą na doświadczeniu zdobytym podczas prowadzenia licznych spraw moich klientów.
+
+Wieloletnia praktyka pozwala mi skutecznie analizować nawet najbardziej skomplikowane problemy prawne oraz dobierać rozwiązania najlepiej odpowiadające indywidualnym potrzebom klienta.
+
+Największym potwierdzeniem jakości mojej pracy są pozytywne opinie klientów oraz osiągane rezultaty prowadzonych postępowań. Do każdej sprawy podchodzę z pełnym zaangażowaniem, zawsze dążąc do ochrony interesów osób, które obdarzyły mnie swoim zaufaniem.
+
+</p>
+
+
+</div>
 
 
 
 
 <footer>
 
-© 2026 Kancelaria Radcy Prawnego Anna Kowalska
+© 2026 Kancelaria Radcy Prawnego Agnieszka Dycha
 
-<br>
+<br><br>
 
 Polityka prywatności | Cookies
 
 </footer>
 
 
+</div>
 
 </body>
 
