@@ -6,10 +6,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kancelaria Radcy Prawnego Anna Kowalska</title>
+<title>Kancelaria Radcy Prawnego Agnieszka Dycha</title>
 
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 
 <style>
@@ -29,17 +29,11 @@ body{
 
 margin:0;
 
-font-family:'Poppins',sans-serif;
+background:#F7F4EE;
 
-background:
+font-family:'Poppins', sans-serif;
 
-linear-gradient(
-180deg,
-#f5f8ff,
-#ffffff
-);
-
-color:#222;
+color:#24364B;
 
 }
 
@@ -47,42 +41,79 @@ color:#222;
 
 .container{
 
-width:86%;
+width:84%;
 
 margin:auto;
+
+padding-top:35px;
 
 }
 
 
 
-/* NAGŁÓWEK */
 
-
-header{
-
-margin-top:35px;
-
-padding:45px;
+.kafelek{
 
 border-radius:40px;
 
+margin-bottom:45px;
+
+padding:60px;
+
+
+box-shadow:
+
+0 25px 60px rgba(40,50,70,0.15);
+
+
+transition:0.3s;
+
+}
+
+
+.kafelek:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 35px 75px rgba(40,50,70,0.2);
+
+}
+
+
+
+
+
+/* PIERWSZY KAFELEK */
+
+
+.header{
 
 background:
 
 linear-gradient(
 135deg,
-#071d38,
-#173f70,
-#071d38
+#3B5D87,
+#5279A6
 );
 
 
-box-shadow:
+color:white;
 
-0 40px 90px rgba(0,0,0,.3);
+}
 
 
-animation: wejscie 1.2s;
+
+.logo-row{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:40px;
 
 }
 
@@ -90,644 +121,109 @@ animation: wejscie 1.2s;
 
 .logo{
 
+width:130px;
+
+height:130px;
+
+
+background:white;
+
+
+border-radius:20px;
+
+
 display:flex;
+
+justify-content:center;
 
 align-items:center;
 
-gap:35px;
+
+text-align:center;
+
+
+color:#3B5D87;
+
+
+font-weight:600;
+
 
 }
 
 
 
-.symbol{
+.nazwa{
 
-font-size:140px;
-
-color:#d7b36a;
-
-text-shadow:
-
-0 0 30px rgba(215,179,106,.8);
-
-}
-
-
-
-.title{
 
 font-family:'Playfair Display',serif;
 
-font-size:48px;
 
-color:white;
+font-size:45px;
 
-margin:0;
 
 white-space:nowrap;
+
 
 }
 
 
 
 
-nav{
+.menu{
 
-margin-top:35px;
 
-padding:18px;
-
-border-radius:25px;
+margin-top:50px;
 
 
 background:
 
 linear-gradient(
 90deg,
-#d7b36a,
-#f4dfab,
-#d7b36a
+#D4B98B,
+#E7D2AA,
+#D4B98B
 );
 
 
-box-shadow:
 
-0 15px 30px rgba(0,0,0,.25);
+border-radius:20px;
+
+
+padding:22px;
+
+
+display:flex;
+
+
+justify-content:space-evenly;
+
 
 }
 
 
 
-nav a{
+.menu a{
 
 text-decoration:none;
 
-color:#071d38;
-
-font-weight:600;
-
-margin-right:35px;
-
-transition:.3s;
-
-}
-
-
-
-nav a:hover{
-
-color:white;
-
-letter-spacing:2px;
-
-}
-
-
-
-/* BANER */
-
-
-.hero{
-
-margin-top:55px;
-
-padding:80px;
-
-display:flex;
-
-align-items:center;
-
-justify-content:space-between;
-
-gap:50px;
-
-
-background:
-
-linear-gradient(
-135deg,
-#ffffff,
-#edf4ff,
-#dbe8fa
-);
-
-
-
-border-radius:45px;
-
-
-box-shadow:
-
-0 40px 90px rgba(0,0,0,.18);
-
-
-overflow:hidden;
-
-position:relative;
-
-}
-
-
-
-.hero:before{
-
-content:"";
-
-position:absolute;
-
-width:600px;
-
-height:600px;
-
-right:-200px;
-
-top:-200px;
-
-
-background:
-
-radial-gradient(
-circle,
-rgba(215,179,106,.35),
-transparent
-);
-
-}
-
-
-
-.hero-text{
-
-position:relative;
-
-z-index:2;
-
-}
-
-
-
-.hero h2{
-
-font-family:'Playfair Display',serif;
-
-font-size:50px;
-
-color:#071d38;
-
-line-height:1.3;
-
-}
-
-
-
-.hero p{
-
-font-size:23px;
-
-line-height:1.8;
-
-}
-
-
-
-button{
-
-margin-top:25px;
-
-padding:18px 45px;
-
-border:none;
-
-border-radius:50px;
-
-
-background:
-
-linear-gradient(
-135deg,
-#d7b36a,
-#a57b32
-);
-
-
-color:white;
-
-font-size:18px;
-
-font-weight:bold;
-
-
-box-shadow:
-
-0 20px 40px rgba(0,0,0,.25);
-
-
-transition:.4s;
-
-}
-
-
-button:hover{
-
-transform:
-
-translateY(-8px)
-scale(1.05);
-
-}
-
-
-
-.photo{
-
-width:340px;
-
-height:340px;
-
-border-radius:50%;
-
-
-background:
-
-linear-gradient(
-135deg,
-white,
-#f5efe3
-);
-
-
-border:
-
-12px solid #d7b36a;
-
-
-
-box-shadow:
-
-0 40px 80px rgba(0,0,0,.25);
-
-
-
-transition:.5s;
-
-
-position:relative;
-
-z-index:2;
-
-}
-
-
-
-.photo:hover{
-
-transform:
-
-rotate(5deg)
-scale(1.05);
-
-}
-
-
-
-
-
-/* SEKCJE */
-
-
-.section{
-
-margin-top:60px;
-
-padding:60px;
-
-
-background:
-
-rgba(255,255,255,.9);
-
-
-border-radius:40px;
-
-
-box-shadow:
-
-0 30px 70px rgba(0,0,0,.12);
-
-
-animation: wejscie 1s;
-
-}
-
-
-
-.section h2{
-
-font-family:'Playfair Display',serif;
-
-font-size:42px;
-
-color:#071d38;
-
-text-align:center;
-
-}
-
-
-
-/* KONTAKT */
-
-
-.contact-text{
-
-text-align:center;
-
-font-size:23px;
-
-line-height:1.8;
-
-}
-
-
-
-.phone{
-
-margin-top:30px;
-
-font-size:45px;
-
-font-weight:bold;
-
-color:#173f70;
-
-
-background:
-
-linear-gradient(
-135deg,
-#f8f2e7,
-#ffffff
-);
-
-
-padding:25px;
-
-border-radius:30px;
-
-
-box-shadow:
-
-0 20px 40px rgba(0,0,0,.15);
-
-}
-
-
-
-
-/* USŁUGI */
-
-
-.cards{
-
-display:flex;
-
-gap:25px;
-
-flex-wrap:wrap;
-
-}
-
-
-
-.card{
-
-flex:1;
-
-min-width:220px;
-
-padding:35px;
-
-
-border-radius:30px;
-
-
-background:
-
-linear-gradient(
-135deg,
-#ffffff,
-#edf4ff
-);
-
-
-
-box-shadow:
-
-0 20px 40px rgba(0,0,0,.12);
-
-
-
-transition:.4s;
-
-
-border:
-
-1px solid rgba(215,179,106,.5);
-
-}
-
-
-
-.card:hover{
-
-transform:
-
-translateY(-15px)
-scale(1.03);
-
-
-box-shadow:
-
-0 35px 60px rgba(0,0,0,.2);
-
-}
-
-
-
-.card h3{
-
-color:#173f70;
-
-font-size:25px;
-
-}
-
-
-
-.card p{
-
-line-height:1.7;
-
-}
-
-
-
-/* OPIS */
-
-
-.description{
-
-font-size:21px;
-
-line-height:2;
-
-text-align:justify;
-
-}
-
-
-
-/* LICZNIKI */
-
-
-.stats{
-
-display:flex;
-
-justify-content:center;
-
-gap:50px;
-
-margin-top:40px;
-
-}
-
-
-
-.stat{
-
-text-align:center;
-
-}
-
-
-
-.stat strong{
-
-display:block;
-
-font-size:45px;
-
-color:#d7b36a;
-
-}
-
-
-
-.stat span{
-
-font-size:18px;
-
-}
-
-
-
-/* OPINIE */
-
-
-.review{
-
-padding:30px;
-
-margin:20px;
-
-border-radius:25px;
-
-
-background:
-
-linear-gradient(
-135deg,
-#ffffff,
-#f5f8ff
-);
-
-
-box-shadow:
-
-0 15px 30px rgba(0,0,0,.1);
+color:#24364B;
 
 
 font-size:19px;
 
+
+font-weight:500;
+
+
+transition:.3s;
+
+
 }
 
 
-
-.stars{
-
-color:#d7b36a;
-
-font-size:25px;
-
-}
-
-
-
-/* STOPKA */
-
-
-footer{
-
-margin-top:70px;
-
-padding:45px;
-
-
-border-radius:40px 40px 0 0;
-
-
-background:
-
-linear-gradient(
-135deg,
-#071d38,
-#173f70
-);
-
+.menu a:hover{
 
 color:white;
-
-
-text-align:center;
-
-line-height:2;
-
-}
-
-
-
-/* ANIMACJA */
-
-
-@keyframes wejscie{
-
-from{
-
-opacity:0;
-
-transform:translateY(40px);
-
-}
-
-
-to{
-
-opacity:1;
-
-transform:translateY(0);
-
-}
 
 }
 
@@ -744,70 +240,76 @@ transform:translateY(0);
 <div class="container">
 
 
-<header>
+<section class="kafelek header">
+
+
+<div class="logo-row">
 
 
 <div class="logo">
 
-<div class="symbol">
-§
-</div>
-
-
-<h1 class="title">
-Kancelaria Radcy Prawnego Anna Kowalska
-</h1>
-
+LOGO<br>
+OIRP<br>
+Lublin
 
 </div>
 
 
 
-<nav>
+<div class="nazwa">
 
-<a href="#kontakt">Kontakt</a>
+Kancelaria Radcy Prawnego Agnieszka Dycha
 
-<a href="#uslugi">Zakres usług</a>
-
-<a href="#opis">O kancelarii</a>
-
-<a href="#opinie">Opinie</a>
-
-</nav>
-
-
-</header>
+</div>
 
 
 
-<section class="hero">
+</div>
 
 
-<div class="hero-text">
 
 
-<h2>
-Przecież nie płacicie mi za to jak wyglądam.
-</h2>
+<div class="menu">
 
 
-<p>
-Płacicie mi za doświadczenie, skuteczność i profesjonalną pomoc prawną.
+<a href="#kontakt">
+Kontakt
+</a>
+
+
+<a href="#uslugi">
+Zakres usług
+</a>
+
+
+<a href="#kancelaria">
+O kancelarii
+</a>
+
+
+</div>
+
+
+
+</section>
+
+<section class="kafelek zdjecie">
+
+
+<div class="photo-frame">
+
+<!-- później tutaj dodamy zdjęcie -->
+
+</div>
+
+
+
+<p class="podpis">
+
+Przecież nie płacicie mi za to, jak wyglądam.
+
 </p>
 
-
-<button>
-Umów konsultację
-</button>
-
-
-</div>
-
-
-
-<div class="photo">
-
-</div>
 
 
 </section>
@@ -815,52 +317,128 @@ Umów konsultację
 
 
 
-<section class="section" id="kontakt">
+<style>
+
+
+.zdjecie{
+
+
+background:
+
+linear-gradient(
+135deg,
+#E7EEF7,
+#F2F6FB
+);
+
+
+text-align:center;
+
+
+}
+
+
+
+.photo-frame{
+
+
+width:400px;
+
+height:500px;
+
+
+margin:auto;
+
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#f5efe5
+);
+
+
+
+border:
+
+8px solid #D4B98B;
+
+
+
+border-radius:25px;
+
+
+
+box-shadow:
+
+0 30px 70px rgba(40,50,70,0.20);
+
+
+}
+
+
+
+.podpis{
+
+
+margin-top:35px;
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:28px;
+
+
+font-style:italic;
+
+
+color:#24364B;
+
+
+}
+
+
+</style>
+
+<section class="kafelek kontakt" id="kontakt">
 
 
 <h2>
+
 Kontakt
+
 </h2>
 
 
 
-<div class="contact-text">
+<div class="gold-line"></div>
 
 
-W sprawie umówienia się na konsultację prawną
-proszę o kontakt telefoniczny:
 
-
-<div class="phone">
+<div class="telefon">
 
 123 456 789
 
 </div>
 
 
-<p>
 
-E-mail:
-<br>
+<div class="dane">
 
 anna.kowalska@radca.pl
 
-</p>
-
-
-<p>
-
-Adres:
-<br>
+<br><br>
 
 ul. Kolorowa 17
+
 <br>
+
 Warszawa
 
-</p>
-
-
 </div>
+
 
 
 </section>
@@ -868,13 +446,114 @@ Warszawa
 
 
 
+<style>
 
-<section class="section" id="uslugi">
+
+.kontakt{
+
+
+background:
+
+linear-gradient(
+135deg,
+#EEF3FA,
+#F8FAFD
+);
+
+
+text-align:center;
+
+
+}
+
+
+
+.kontakt h2{
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:48px;
+
+
+margin:0;
+
+
+color:#3B5D87;
+
+
+}
+
+
+
+.gold-line{
+
+
+width:100px;
+
+
+height:3px;
+
+
+background:#D4B98B;
+
+
+margin:25px auto 45px;
+
+
+}
+
+
+
+.telefon{
+
+
+font-size:50px;
+
+
+font-weight:600;
+
+
+color:#3B5D87;
+
+
+margin-bottom:35px;
+
+
+}
+
+
+
+.dane{
+
+
+font-size:22px;
+
+
+line-height:1.8;
+
+
+color:#394B60;
+
+
+}
+
+
+</style>
+
+<section class="kafelek uslugi" id="uslugi">
 
 
 <h2>
+
 Zakres usług
+
 </h2>
+
+
+
+<div class="gold-line"></div>
 
 
 
@@ -888,15 +567,11 @@ Prawo cywilne
 </h3>
 
 <p>
-
 Pomoc prawna w sprawach cywilnych,
-sporach, zobowiązaniach oraz ochronie
-praw i interesów klientów.
-
+sporach oraz ochronie praw i interesów klientów.
 </p>
 
 </div>
-
 
 
 
@@ -907,14 +582,11 @@ Umowy
 </h3>
 
 <p>
-
-Przygotowywanie, analiza oraz opiniowanie
-umów i dokumentów prawnych.
-
+Przygotowywanie, analiza i opiniowanie
+umów oraz dokumentów prawnych.
 </p>
 
 </div>
-
 
 
 
@@ -925,28 +597,23 @@ Konsultacje prawne
 </h3>
 
 <p>
-
 Profesjonalna analiza sytuacji prawnej
-oraz wskazanie możliwych rozwiązań.
-
+i przedstawienie możliwych rozwiązań.
 </p>
 
 </div>
 
 
 
-
 <div class="card">
 
 <h3>
-Reprezentacja klientów
+Reprezentacja
 </h3>
 
 <p>
-
 Reprezentowanie klientów przed sądami
-i innymi instytucjami.
-
+oraz innymi instytucjami.
 </p>
 
 </div>
@@ -961,14 +628,170 @@ i innymi instytucjami.
 
 
 
+<style>
 
 
-<section class="section" id="opis">
+.uslugi{
+
+
+background:
+
+linear-gradient(
+135deg,
+#F4F7FB,
+#FBFCFD
+);
+
+
+text-align:center;
+
+
+}
+
+
+
+.uslugi h2{
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:48px;
+
+
+color:#3B5D87;
+
+
+}
+
+
+
+
+.cards{
+
+
+display:grid;
+
+
+grid-template-columns:1fr 1fr;
+
+
+gap:30px;
+
+
+margin-top:40px;
+
+
+}
+
+
+
+.card{
+
+
+background:
+
+linear-gradient(
+135deg,
+#ffffff,
+#F2F5FA
+);
+
+
+
+padding:35px;
+
+
+border-radius:30px;
+
+
+text-align:left;
+
+
+box-shadow:
+
+0 15px 35px rgba(40,50,70,0.10);
+
+
+
+border:
+
+1px solid rgba(212,185,139,0.4);
+
+
+
+transition:.3s;
+
+
+}
+
+
+
+.card:hover{
+
+
+transform:translateY(-6px);
+
+
+box-shadow:
+
+0 25px 50px rgba(40,50,70,0.18);
+
+
+}
+
+
+
+.card h3{
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:28px;
+
+
+color:#3B5D87;
+
+
+margin-top:0;
+
+
+}
+
+
+
+.card p{
+
+
+font-size:17px;
+
+
+line-height:1.7;
+
+
+color:#394B60;
+
+
+}
+
+
+
+</style>
+
+<section class="kafelek kancelaria" id="kancelaria">
 
 
 <h2>
+
 O kancelarii
+
 </h2>
+
+
+
+<div class="gold-line"></div>
+
 
 
 
@@ -1016,117 +839,35 @@ zaangażowania
 </div>
 
 
+
 </div>
 
 
 
-<p class="description">
+
+<p class="opis">
 
 
-Jako radca prawny od wielu lat świadczę
-profesjonalną pomoc prawną, opartą na
-doświadczeniu oraz indywidualnym podejściu
-do każdej sprawy.
+Jako radca prawny od wielu lat świadczę profesjonalną pomoc prawną, opartą na doświadczeniu, wiedzy oraz indywidualnym podejściu do każdej sprawy.
 
 
 <br><br>
 
 
-Wieloletnia praktyka pozwala mi skutecznie
-analizować problemy prawne oraz dobierać
-rozwiązania najlepiej odpowiadające potrzebom
-moich klientów.
+Moim celem jest znalezienie najlepszego rozwiązania prawnego dla każdego klienta oraz zapewnienie rzetelnego wsparcia na każdym etapie prowadzonego postępowania.
 
 
 <br><br>
 
 
-Do każdej sprawy podchodzę z pełnym
-zaangażowaniem, dbając o ochronę praw
-i interesów osób, które obdarzyły mnie
-swoim zaufaniem.
+Każda sprawa traktowana jest indywidualnie, z pełnym zaangażowaniem oraz dbałością o ochronę praw i interesów klientów.
 
-
-</p>
-
-
-</section>
-
-
-
-
-
-
-<section class="section" id="opinie">
-
-
-<h2>
-Opinie klientów
-</h2>
-
-
-
-<div class="review">
-
-<div class="stars">
-★★★★★
-</div>
-
-
-Profesjonalne podejście, szybki kontakt
-i skuteczna pomoc prawna.
-
-
-</div>
-
-
-
-<div class="review">
-
-<div class="stars">
-★★★★★
-</div>
-
-
-Pełne zaangażowanie oraz indywidualne
-podejście do sprawy.
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-
-
-
-<section class="section">
-
-
-<h2>
-Znajdź kancelarię
-</h2>
-
-
-
-<p style="text-align:center;font-size:22px">
-
-Tutaj później dodamy mapę Google.
-
-<br>
-
-ul. Kolorowa 17, Warszawa
 
 </p>
 
 
 
 </section>
-
 
 
 
@@ -1135,37 +876,36 @@ ul. Kolorowa 17, Warszawa
 <footer>
 
 
-Kancelaria Radcy Prawnego
-<br>
+<h3>
 
-Anna Kowalska
+Kancelaria Radcy Prawnego Agnieszka Dycha
 
-
-<br><br>
+</h3>
 
 
-Telefon:
+
+<p>
+
 123 456 789
 
+<br>
+
+agnieszka.dycha@oirp.pl
 
 <br>
 
+ul. Hutnicza 3, Lublin
 
-anna.kowalska@radca.pl
-
-
-<br><br>
+</p>
 
 
-Polityka prywatności
-|
-Pliki cookies
 
-
-<br><br>
-
+<p class="copyright">
 
 © 2026 Wszystkie prawa zastrzeżone
+
+</p>
+
 
 
 </footer>
@@ -1178,4 +918,291 @@ Pliki cookies
 
 </body>
 
+
 </html>
+
+
+
+
+
+<style>
+
+
+.kancelaria{
+
+
+background:
+
+linear-gradient(
+135deg,
+#FBFCFD,
+#FFFFFF
+);
+
+
+
+}
+
+
+
+.kancelaria h2{
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:48px;
+
+
+text-align:center;
+
+
+color:#3B5D87;
+
+
+}
+
+
+
+
+.stats{
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+gap:80px;
+
+
+margin:40px 0;
+
+
+}
+
+
+
+.stat{
+
+
+text-align:center;
+
+
+}
+
+
+
+.stat strong{
+
+
+display:block;
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:55px;
+
+
+color:#D4B98B;
+
+
+}
+
+
+
+.stat span{
+
+
+font-size:18px;
+
+
+color:#394B60;
+
+
+}
+
+
+
+
+.opis{
+
+
+font-size:20px;
+
+
+line-height:2;
+
+
+text-align:justify;
+
+
+color:#394B60;
+
+
+}
+
+
+
+
+footer{
+
+
+background:
+
+linear-gradient(
+135deg,
+#3B5D87,
+#5279A6
+);
+
+
+
+color:white;
+
+
+border-radius:40px;
+
+
+padding:50px;
+
+
+text-align:center;
+
+
+margin-top:20px;
+
+
+}
+
+
+
+footer h3{
+
+
+font-size:30px;
+
+
+font-family:'Playfair Display',serif;
+
+
+}
+
+
+
+footer p{
+
+
+font-size:18px;
+
+
+line-height:2;
+
+
+}
+
+
+
+.copyright{
+
+
+opacity:.8;
+
+
+font-size:14px;
+
+
+}
+
+
+
+@media(max-width:900px){
+
+
+.container{
+
+width:92%;
+
+}
+
+
+
+.logo-row{
+
+
+flex-direction:column;
+
+
+}
+
+
+
+.nazwa{
+
+
+font-size:30px;
+
+
+white-space:normal;
+
+
+text-align:center;
+
+
+}
+
+
+
+.cards{
+
+
+grid-template-columns:1fr;
+
+
+}
+
+
+
+.stats{
+
+
+flex-direction:column;
+
+
+gap:30px;
+
+
+}
+
+
+
+.photo-frame{
+
+
+width:90%;
+
+
+height:420px;
+
+
+}
+
+
+
+.telefon{
+
+
+font-size:38px;
+
+
+}
+
+
+
+}
+
+
+
+</style>
